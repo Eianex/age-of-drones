@@ -1,6 +1,6 @@
 name: Idea
 description: Suggest a unit, a feature or a balance change.
-labels: [idea]
+labels: [enhancement]
 body:
   - type: textarea
     id: idea

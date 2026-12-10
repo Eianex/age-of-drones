@@ -34,7 +34,7 @@
 
 ## Community
 
-Fan art, clips and great battles are welcome. Share them in an issue with the **community** label, and the best ones may end up here.
+Fan art, clips and great battles are welcome. Share them in an issue whose title starts with "Community:", and the best ones may end up here.
 
 ## Private contact
 
