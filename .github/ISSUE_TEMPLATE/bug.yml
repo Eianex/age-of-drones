@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Age of Drones doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: The steps, if you know them.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: In the bottom-left corner of the main menu (for example 0.3.1).
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version
+      placeholder: e.g. Samsung Galaxy S23, Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag them here if you have any.
